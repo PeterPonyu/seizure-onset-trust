@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it.
+title: "seizure-onset-trust: cross-hospital seizure onset zone fusion and patient-level reliability"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Yiyao
+    orcid: "https://orcid.org/0009-0002-7030-802X"
+  - family-names: Fu
+    given-names: Zeyu
+    orcid: "https://orcid.org/0009-0001-8329-0108"
+doi: "10.5281/zenodo.25826527"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/PeterPonyu/seizure-onset-trust"
+keywords:
+  - intracranial EEG
+  - seizure onset zone
+  - epilepsy surgery
+  - multimodal fusion
+  - uncertainty estimation
+  - cross-hospital generalization
